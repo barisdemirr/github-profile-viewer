@@ -1,0 +1,132 @@
+body {
+    background-color: #0d1117;
+    color: #e6edf3;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.search-div {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#search-input {
+    all: unset;
+    background-color: #232e3f;
+    height: 20px;
+    width: 300px;
+    padding: 15px;
+    border-radius: 25px;
+    border: 3px solid transparent;
+    transition: .4s;
+}
+
+#search-input:focus {
+    border-color: #fff;
+    box-shadow: 0 0 10px #fff;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.error-div {
+    display: none;
+    justify-content: center;
+    border: 1px solid #fff;
+    height: 40px;
+    margin-top: 35px;
+    background-color: #232e3f;
+}
+
+.error-div--activated {
+    display: flex;
+}
+
+#error-message {
+    position: absolute;
+    top: 118px;
+    font-size: 19px;
+}
+
+.profile-card {
+    display: none;
+}
+
+.profile-card--activated {
+    display: block;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.profile-picture {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 2px solid #30363d;
+}
+
+.profile-name {
+    font-size: 28px;
+    font-weight: 600;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+.profile-id {
+    font-size: 20px;
+    font-weight: 300;
+    color: #8b949e;
+    margin: 0;
+}
+
+.profile-stats {
+    margin-top: 15px;
+    font-size: 16px;
+    color: #8b949e;
+}
+
+.profile-stats span {
+    margin: 0 5px;
+}
+
+.divider {
+    border: none;
+    height: 1px;
+    background-color: #21262d;
+    margin: 20px 0;
+}
+
+.repo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.repo-card {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.repo-card h3 {
+    color: #58a6ff;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.repo-card p {
+    color: #8b949e;
+    margin: 0;
+    font-size: 14px;
+}
